@@ -30,6 +30,11 @@ The location in **Zagreb** {{ <flag code="hr"/>}} will be specified.
 
 In **Vilnius** {{ <flag code="lt"/>}} the competition takes place at Vilnius Lyceum at **Širvintų g. 82, Vilnius.**
 
+In **Tallinn** {{ <flag code="es"/>}} the competition will take place in Tallinna Reaalkool at **Estonia pst. 6., Tallinn.**
+
+In **Tartu** {{ <flag code="es"/>}} the competition will take place in University of Tartu Delta Centre at **Narva mnt. 18., Tartu.**
+
+
 ## Registration
 
 Registration for both categories is open until **8.1.2027**.

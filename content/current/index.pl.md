@@ -30,6 +30,10 @@ W **Zagrzebiu** {{ <flag code="hr"/> }} dokładne miejsce zostanie określone p�
 
 W **Wilnie** {{ <flag code="lt"/> }} miejsce zawodów to Vilnius Lyceum, **Širvintų g. 82, Vilnius.**
 
+W **Tallinnie** {{ <flag code="es"/>}} miejsce zawodów toTallinna Reaalkool, **Estonia pst. 6, Tallinn.**
+
+W **Tartu** {{ <flag code="es"/>}} miejsce zawodów to Centrum Delta Uniwersytetu w Tartu, **Narva mnt. 18, Tartu.**
+
 ## Rejestracja
 
 Rejestracja dla obu kategorii będzie otwarta do **8.1.2027**.

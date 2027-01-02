@@ -19,7 +19,8 @@ items = [
 "<img class='flag' src='/flags/sk.svg'> **Bratislava, Košice**",
 "<img class='flag' src='/flags/pl.svg'> **Krakov, Varšava**",
 "<img class='flag' src='/flags/hr.svg'> **Záhřeb**",
-"<img class='flag' src='/flags/lt.svg'> **Vilnius**"
+"<img class='flag' src='/flags/lt.svg'> **Vilnius**",
+"<img class='flag' src='/flags/es.svg'> **Tallinn, Tartu**"
 ]
 
 [[extra.boxes]]

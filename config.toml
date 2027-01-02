@@ -138,3 +138,15 @@ name="Vilnius"
 id="vilnius"
 elem_capacity=0
 high_capacity=15
+
+[[extra.place]]
+name="Tallinn"
+id="tallinn"
+elem_capacity=0
+high_capacity=8
+
+[[extra.place]]
+name="Tartu"
+id="tartu"
+elem_capacity=0
+high_capacity=5

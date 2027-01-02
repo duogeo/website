@@ -31,6 +31,10 @@ Místo konání v **Záhřebu** {{ <flag code="hr"/>}} bude ještě upřesněno.
 
 Ve **Vilniusu** {{ <flag code="lt"/>}} se soutěž koná Vilniuském lyceu na adrese **Širvintų g. 82, Vilnius.**
 
+V **Tallinnu** {{ <flag code="es"/>}} se soutěž koná na Tallinna Reaalkool na adrese **Estonia pst. 6., Tallinn.**
+
+V **Tartu** {{ <flag code="es"/>}} se soutěž koná na Tarturské Univerzitě Delta Centre na adrese **Narva mnt. 18., Tartu.**
+
 ## Registrace
 
 Registrujte se do obou kategorií do **8.1.2027**.
